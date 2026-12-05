@@ -1,1 +1,6 @@
-
+{
+  "title": "Greenscreen '89 (Tetris for Gameboy)",
+  "description": "A hybrid recomp of the gameboy tetris that adds a touch screen layer and multiplayer options.",
+  "art": "docs/ss.jpg",
+  "install_notes": "REV A Rom required to install",
+  }
