@@ -3,6 +3,11 @@
 
 A touchscreen Android app (now with beta ios build) for playing the 1989 Game Boy Tetris from **your own cartridge**. It has swipe and flick controls, link-cable multiplayer (same Wi-Fi, USB-C phone to phone, or online) and a built-in CPU opponent.
 
+[![Listed on Decomp Buddy](https://decompbuddy.com/badge.svg)](https://decompbuddy.com/games/tetris-greenscreen-89-game-boy)
+
+
+[![Install With Decomp Buddy](https://decompbuddy.com/install-button.svg)](https://decompbuddy.com/games/tetris-greenscreen-89-game-boy?install)
+
 **No game is included.** This repository and the app contain no Nintendo code, graphics, music or data. On first launch the app asks for your ROM image and checks it against the fingerprint of the *Tetris (World) (Rev A)* cartridge (MD5 `982ed5d2b12a0377eb14bcdc4123744e`). Dump it from a cartridge you own.
 
 Unofficial fan project, personal and non-commercial. Not affiliated with The Tetris Company, Tetris Holding, Nintendo or ELORG. See [CREDITS.md](CREDITS.md).
